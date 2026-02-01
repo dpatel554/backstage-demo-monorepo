@@ -1,0 +1,6 @@
+site_name: Restaurant Search API Docs
+nav:
+  - Home: index.md
+  - API Reference: api.md
+plugins:
+  - techdocs-core
